@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "schema_version": "2.0.0",
+    "system_repo": "contribute-sh/httpsig",
+    "github_repo_id": 1517529731,
+    "mode": "closed_test",
+    "stop_holder_owner_id": 129975483,
+    "steward_owner_id": 0,
+    "deputy_owner_id": 0,
+    "team_owner_ids": [
+      129975483
+    ],
+    "redraw_hours": 6,
+    "last_reconciled_at": "2026-12-30T04:17:46Z",
+    "last_processed_comment_id": 1,
+    "ndjson_sha256": "sha256:6fe812326da2c9187d2d46a21e7530aebf88437b9fdd283770efcdde1d460dbe",
+    "duplicate_events_ignored": 0
+  },
+  "system": {
+    "stopped": false,
+    "merges_paused": false,
+    "throttled": false,
+    "max_review_wait_hours": 0,
+    "revert_history": [],
+    "pending_redraws": [],
+    "release_blockers": []
+  },
+  "owners": {},
+  "machine_to_owner": {},
+  "clause_test_authors": {},
+  "issues": {},
+  "pull_requests": {},
+  "releases": [],
+  "embargo_merges": [],
+  "event_log": [
+    {
+      "comment_id": 1,
+      "created_at": "2026-12-30T04:17:46Z",
+      "type": "init_system",
+      "status": "accepted",
+      "detail": "initialized contribute-sh/httpsig (repo_id=1517529731, mode=closed_test)"
+    }
+  ]
+}
