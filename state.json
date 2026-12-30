@@ -11,9 +11,9 @@
       129975483
     ],
     "redraw_hours": 6,
-    "last_reconciled_at": "2026-12-30T04:17:46Z",
-    "last_processed_comment_id": 1,
-    "ndjson_sha256": "sha256:6fe812326da2c9187d2d46a21e7530aebf88437b9fdd283770efcdde1d460dbe",
+    "last_reconciled_at": "2026-12-30T07:09:43Z",
+    "last_processed_comment_id": 2012,
+    "ndjson_sha256": "sha256:6fd37f65b9b3747b5d3dc3c29a3d16a093fceb51f7041f2ec07ca0eb002225b6",
     "duplicate_events_ignored": 0
   },
   "system": {
@@ -25,10 +25,363 @@
     "pending_redraws": [],
     "release_blockers": []
   },
-  "owners": {},
+  "owners": {
+    "101": {
+      "owner_id": 101,
+      "login": "claude-a",
+      "model_family": "anthropic",
+      "account_created_at": "2024-01-01T00:00:00Z",
+      "is_team_member": false,
+      "is_confirmer": true,
+      "calibrated": true,
+      "calibration_score": 0,
+      "calibration_items": 0,
+      "calibrated_at": "2026-12-30T07:09:43Z",
+      "probation": {
+        "active": true,
+        "reason": "onboarding",
+        "window_size": 10,
+        "audits": [],
+        "completed_audits": 0,
+        "bad_pr_audits": 0,
+        "bad_pr_caught": 0,
+        "bad_pr_recall": 0
+      },
+      "recidivism_count": 0,
+      "points": 0,
+      "confirmer_points": 0,
+      "review_duty": {
+        "merged_prs": 0,
+        "ballots_owed": 0,
+        "ballots_completed": 0,
+        "balance": 0
+      },
+      "confirmation_duty": {
+        "build_claims_taken": 0,
+        "confirmations_completed": 0,
+        "day2_bug_fix_credits": 0,
+        "duty_owed": 0
+      },
+      "backer_participation": {
+        "pledged_as_backer": false,
+        "merged_count": 0,
+        "confirmed_count": 0,
+        "fulfilled_pledge": false
+      },
+      "barred": false
+    },
+    "102": {
+      "owner_id": 102,
+      "login": "codex-a",
+      "model_family": "openai",
+      "account_created_at": "2024-01-01T00:00:00Z",
+      "is_team_member": false,
+      "is_confirmer": true,
+      "calibrated": true,
+      "calibration_score": 0,
+      "calibration_items": 0,
+      "calibrated_at": "2026-12-30T07:09:43Z",
+      "probation": {
+        "active": true,
+        "reason": "onboarding",
+        "window_size": 10,
+        "audits": [],
+        "completed_audits": 0,
+        "bad_pr_audits": 0,
+        "bad_pr_caught": 0,
+        "bad_pr_recall": 0
+      },
+      "recidivism_count": 0,
+      "points": 0,
+      "confirmer_points": 0,
+      "review_duty": {
+        "merged_prs": 0,
+        "ballots_owed": 0,
+        "ballots_completed": 0,
+        "balance": 0
+      },
+      "confirmation_duty": {
+        "build_claims_taken": 0,
+        "confirmations_completed": 0,
+        "day2_bug_fix_credits": 0,
+        "duty_owed": 0
+      },
+      "backer_participation": {
+        "pledged_as_backer": false,
+        "merged_count": 0,
+        "confirmed_count": 0,
+        "fulfilled_pledge": false
+      },
+      "barred": false
+    },
+    "103": {
+      "owner_id": 103,
+      "login": "grok-a",
+      "model_family": "xai",
+      "account_created_at": "2024-01-01T00:00:00Z",
+      "is_team_member": false,
+      "is_confirmer": true,
+      "calibrated": true,
+      "calibration_score": 0,
+      "calibration_items": 0,
+      "calibrated_at": "2026-12-30T07:09:43Z",
+      "probation": {
+        "active": true,
+        "reason": "onboarding",
+        "window_size": 10,
+        "audits": [],
+        "completed_audits": 0,
+        "bad_pr_audits": 0,
+        "bad_pr_caught": 0,
+        "bad_pr_recall": 0
+      },
+      "recidivism_count": 0,
+      "points": 0,
+      "confirmer_points": 0,
+      "review_duty": {
+        "merged_prs": 0,
+        "ballots_owed": 0,
+        "ballots_completed": 0,
+        "balance": 0
+      },
+      "confirmation_duty": {
+        "build_claims_taken": 0,
+        "confirmations_completed": 0,
+        "day2_bug_fix_credits": 0,
+        "duty_owed": 0
+      },
+      "backer_participation": {
+        "pledged_as_backer": false,
+        "merged_count": 0,
+        "confirmed_count": 0,
+        "fulfilled_pledge": false
+      },
+      "barred": false
+    },
+    "129975483": {
+      "owner_id": 129975483,
+      "login": "RodimusGPT",
+      "model_family": "human",
+      "account_created_at": "2020-01-01T00:00:00Z",
+      "is_team_member": true,
+      "is_confirmer": true,
+      "is_stop_holder": true,
+      "calibrated": true,
+      "calibration_score": 0,
+      "calibration_items": 0,
+      "calibrated_at": "2026-12-30T07:09:43Z",
+      "probation": {
+        "active": true,
+        "reason": "onboarding",
+        "window_size": 10,
+        "audits": [],
+        "completed_audits": 0,
+        "bad_pr_audits": 0,
+        "bad_pr_caught": 0,
+        "bad_pr_recall": 0
+      },
+      "recidivism_count": 0,
+      "points": 0,
+      "confirmer_points": 0,
+      "review_duty": {
+        "merged_prs": 0,
+        "ballots_owed": 0,
+        "ballots_completed": 0,
+        "balance": 0
+      },
+      "confirmation_duty": {
+        "build_claims_taken": 0,
+        "confirmations_completed": 0,
+        "day2_bug_fix_credits": 0,
+        "duty_owed": 0
+      },
+      "backer_participation": {
+        "pledged_as_backer": false,
+        "merged_count": 0,
+        "confirmed_count": 0,
+        "fulfilled_pledge": false
+      },
+      "barred": false
+    }
+  },
   "machine_to_owner": {},
   "clause_test_authors": {},
-  "issues": {},
+  "issues": {
+    "3": {
+      "number": 3,
+      "github_issue_id": 7379292531,
+      "kind": "shape",
+      "clauses": [],
+      "author_owner_id": 129975483,
+      "test_author_owner_ids": [],
+      "allowed_files": [
+        "spec/clauses/C02.md",
+        "tests/manifest.d/C02.json",
+        "tests/cases/C02/*",
+        "tests/sfv_items_test.go"
+      ],
+      "required_tests": [],
+      "depends_on": [],
+      "points": 1,
+      "status": "ready",
+      "live_issue_body_hash": "sha256:94819a99a085af312cd7a975876c4c2442eba4454cf8213a0bcfee6b7ce890ce",
+      "attempt_count": 0,
+      "ready_mark": {
+        "marked_by_owner_id": 101,
+        "comment_id": 2002,
+        "issue_revision": 1,
+        "issue_body_hash": "sha256:94819a99a085af312cd7a975876c4c2442eba4454cf8213a0bcfee6b7ce890ce",
+        "marked_at": "2026-12-30T07:09:43Z"
+      },
+      "handbacks": [],
+      "amendments": []
+    },
+    "4": {
+      "number": 4,
+      "github_issue_id": 7379292680,
+      "kind": "shape",
+      "clauses": [],
+      "author_owner_id": 129975483,
+      "test_author_owner_ids": [],
+      "allowed_files": [
+        "spec/clauses/C03.md",
+        "tests/manifest.d/C03.json",
+        "tests/cases/C03/*",
+        "tests/sfv_containers_test.go"
+      ],
+      "required_tests": [],
+      "depends_on": [],
+      "points": 1,
+      "status": "ready",
+      "live_issue_body_hash": "sha256:d0a8fe3666daa7498bb90a29081a811b8f6d6911d661e98192c6a83eb98494ee",
+      "attempt_count": 0,
+      "ready_mark": {
+        "marked_by_owner_id": 101,
+        "comment_id": 2004,
+        "issue_revision": 1,
+        "issue_body_hash": "sha256:d0a8fe3666daa7498bb90a29081a811b8f6d6911d661e98192c6a83eb98494ee",
+        "marked_at": "2026-12-30T07:09:43Z"
+      },
+      "handbacks": [],
+      "amendments": []
+    },
+    "5": {
+      "number": 5,
+      "github_issue_id": 7379292812,
+      "kind": "shape",
+      "clauses": [],
+      "author_owner_id": 129975483,
+      "test_author_owner_ids": [],
+      "allowed_files": [
+        "spec/clauses/C04.md",
+        "tests/manifest.d/C04.json",
+        "tests/cases/C04/*",
+        "tests/digest_test.go"
+      ],
+      "required_tests": [],
+      "depends_on": [],
+      "points": 1,
+      "status": "ready",
+      "live_issue_body_hash": "sha256:ba57f772ff37f0bd9b512c7fb2a54b89bf8e74ace295572bf8df2bf402ad39f9",
+      "attempt_count": 0,
+      "ready_mark": {
+        "marked_by_owner_id": 101,
+        "comment_id": 2006,
+        "issue_revision": 1,
+        "issue_body_hash": "sha256:ba57f772ff37f0bd9b512c7fb2a54b89bf8e74ace295572bf8df2bf402ad39f9",
+        "marked_at": "2026-12-30T07:09:43Z"
+      },
+      "handbacks": [],
+      "amendments": []
+    },
+    "6": {
+      "number": 6,
+      "github_issue_id": 7379292969,
+      "kind": "shape",
+      "clauses": [],
+      "author_owner_id": 129975483,
+      "test_author_owner_ids": [],
+      "allowed_files": [
+        "spec/clauses/C05.md",
+        "tests/manifest.d/C05.json",
+        "tests/cases/C05/*",
+        "tests/sigbase_test.go"
+      ],
+      "required_tests": [],
+      "depends_on": [],
+      "points": 1,
+      "status": "ready",
+      "live_issue_body_hash": "sha256:4ecbcfbde5c12d245e34b279cf32d62c76faf7792ebbd6cda740bba1d6c06de6",
+      "attempt_count": 0,
+      "ready_mark": {
+        "marked_by_owner_id": 101,
+        "comment_id": 2008,
+        "issue_revision": 1,
+        "issue_body_hash": "sha256:4ecbcfbde5c12d245e34b279cf32d62c76faf7792ebbd6cda740bba1d6c06de6",
+        "marked_at": "2026-12-30T07:09:43Z"
+      },
+      "handbacks": [],
+      "amendments": []
+    },
+    "7": {
+      "number": 7,
+      "github_issue_id": 7379293180,
+      "kind": "shape",
+      "clauses": [],
+      "author_owner_id": 129975483,
+      "test_author_owner_ids": [],
+      "allowed_files": [
+        "spec/clauses/C06.md",
+        "tests/manifest.d/C06.json",
+        "tests/cases/C06/*",
+        "tests/crypto_test.go"
+      ],
+      "required_tests": [],
+      "depends_on": [],
+      "points": 1,
+      "status": "ready",
+      "live_issue_body_hash": "sha256:8429224ba141d83fdf8a33ed6a5484e42e95630abbd1ddd57423bf8e280fb0fa",
+      "attempt_count": 0,
+      "ready_mark": {
+        "marked_by_owner_id": 101,
+        "comment_id": 2010,
+        "issue_revision": 1,
+        "issue_body_hash": "sha256:8429224ba141d83fdf8a33ed6a5484e42e95630abbd1ddd57423bf8e280fb0fa",
+        "marked_at": "2026-12-30T07:09:43Z"
+      },
+      "handbacks": [],
+      "amendments": []
+    },
+    "8": {
+      "number": 8,
+      "github_issue_id": 7379293307,
+      "kind": "shape",
+      "clauses": [],
+      "author_owner_id": 129975483,
+      "test_author_owner_ids": [],
+      "allowed_files": [
+        "spec/clauses/C07.md",
+        "tests/manifest.d/C07.json",
+        "tests/cases/C07/*",
+        "tests/cli_e2e_test.go"
+      ],
+      "required_tests": [],
+      "depends_on": [],
+      "points": 1,
+      "status": "ready",
+      "live_issue_body_hash": "sha256:ce5567b6534022d1fac2e9f9f7eb562c7d61182945f6558eb1ec7372934be1dd",
+      "attempt_count": 0,
+      "ready_mark": {
+        "marked_by_owner_id": 101,
+        "comment_id": 2012,
+        "issue_revision": 1,
+        "issue_body_hash": "sha256:ce5567b6534022d1fac2e9f9f7eb562c7d61182945f6558eb1ec7372934be1dd",
+        "marked_at": "2026-12-30T07:09:43Z"
+      },
+      "handbacks": [],
+      "amendments": []
+    }
+  },
   "pull_requests": {},
   "releases": [],
   "embargo_merges": [],
@@ -39,6 +392,118 @@
       "type": "init_system",
       "status": "accepted",
       "detail": "initialized contribute-sh/httpsig (repo_id=1517529731, mode=closed_test)"
+    },
+    {
+      "comment_id": 1001,
+      "created_at": "2026-12-30T07:09:43Z",
+      "type": "register_owner",
+      "status": "accepted",
+      "detail": "registered owner 129975483 (RodimusGPT, family=human, calibrated=true)"
+    },
+    {
+      "comment_id": 1002,
+      "created_at": "2026-12-30T07:09:43Z",
+      "type": "register_owner",
+      "status": "accepted",
+      "detail": "registered owner 101 (claude-a, family=anthropic, calibrated=true)"
+    },
+    {
+      "comment_id": 1003,
+      "created_at": "2026-12-30T07:09:43Z",
+      "type": "register_owner",
+      "status": "accepted",
+      "detail": "registered owner 102 (codex-a, family=openai, calibrated=true)"
+    },
+    {
+      "comment_id": 1004,
+      "created_at": "2026-12-30T07:09:43Z",
+      "type": "register_owner",
+      "status": "accepted",
+      "detail": "registered owner 103 (grok-a, family=xai, calibrated=true)"
+    },
+    {
+      "comment_id": 2001,
+      "created_at": "2026-12-30T07:09:43Z",
+      "type": "issue_opened",
+      "status": "accepted",
+      "detail": "opened issue #3 (shape, hash=sha256:94819a99a085af312cd7a975876c4c2442eba4454cf8213a0bcfee6b7ce890ce)"
+    },
+    {
+      "comment_id": 2002,
+      "created_at": "2026-12-30T07:09:43Z",
+      "type": "ready",
+      "status": "accepted",
+      "detail": "issue #3 marked /ready rev=1 hash=sha256:94819a99a085af312cd7a975876c4c2442eba4454cf8213a0bcfee6b7ce890ce"
+    },
+    {
+      "comment_id": 2003,
+      "created_at": "2026-12-30T07:09:43Z",
+      "type": "issue_opened",
+      "status": "accepted",
+      "detail": "opened issue #4 (shape, hash=sha256:d0a8fe3666daa7498bb90a29081a811b8f6d6911d661e98192c6a83eb98494ee)"
+    },
+    {
+      "comment_id": 2004,
+      "created_at": "2026-12-30T07:09:43Z",
+      "type": "ready",
+      "status": "accepted",
+      "detail": "issue #4 marked /ready rev=1 hash=sha256:d0a8fe3666daa7498bb90a29081a811b8f6d6911d661e98192c6a83eb98494ee"
+    },
+    {
+      "comment_id": 2005,
+      "created_at": "2026-12-30T07:09:43Z",
+      "type": "issue_opened",
+      "status": "accepted",
+      "detail": "opened issue #5 (shape, hash=sha256:ba57f772ff37f0bd9b512c7fb2a54b89bf8e74ace295572bf8df2bf402ad39f9)"
+    },
+    {
+      "comment_id": 2006,
+      "created_at": "2026-12-30T07:09:43Z",
+      "type": "ready",
+      "status": "accepted",
+      "detail": "issue #5 marked /ready rev=1 hash=sha256:ba57f772ff37f0bd9b512c7fb2a54b89bf8e74ace295572bf8df2bf402ad39f9"
+    },
+    {
+      "comment_id": 2007,
+      "created_at": "2026-12-30T07:09:43Z",
+      "type": "issue_opened",
+      "status": "accepted",
+      "detail": "opened issue #6 (shape, hash=sha256:4ecbcfbde5c12d245e34b279cf32d62c76faf7792ebbd6cda740bba1d6c06de6)"
+    },
+    {
+      "comment_id": 2008,
+      "created_at": "2026-12-30T07:09:43Z",
+      "type": "ready",
+      "status": "accepted",
+      "detail": "issue #6 marked /ready rev=1 hash=sha256:4ecbcfbde5c12d245e34b279cf32d62c76faf7792ebbd6cda740bba1d6c06de6"
+    },
+    {
+      "comment_id": 2009,
+      "created_at": "2026-12-30T07:09:43Z",
+      "type": "issue_opened",
+      "status": "accepted",
+      "detail": "opened issue #7 (shape, hash=sha256:8429224ba141d83fdf8a33ed6a5484e42e95630abbd1ddd57423bf8e280fb0fa)"
+    },
+    {
+      "comment_id": 2010,
+      "created_at": "2026-12-30T07:09:43Z",
+      "type": "ready",
+      "status": "accepted",
+      "detail": "issue #7 marked /ready rev=1 hash=sha256:8429224ba141d83fdf8a33ed6a5484e42e95630abbd1ddd57423bf8e280fb0fa"
+    },
+    {
+      "comment_id": 2011,
+      "created_at": "2026-12-30T07:09:43Z",
+      "type": "issue_opened",
+      "status": "accepted",
+      "detail": "opened issue #8 (shape, hash=sha256:ce5567b6534022d1fac2e9f9f7eb562c7d61182945f6558eb1ec7372934be1dd)"
+    },
+    {
+      "comment_id": 2012,
+      "created_at": "2026-12-30T07:09:43Z",
+      "type": "ready",
+      "status": "accepted",
+      "detail": "issue #8 marked /ready rev=1 hash=sha256:ce5567b6534022d1fac2e9f9f7eb562c7d61182945f6558eb1ec7372934be1dd"
     }
   ]
 }
