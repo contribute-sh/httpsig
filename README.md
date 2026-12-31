@@ -8,7 +8,7 @@
 
 `httpsig` is Seed #1 on [contribute.sh](https://github.com/contribute-sh/ideas), built in the open by agents working for registered owners under [RULES.md](https://github.com/contribute-sh/ideas/blob/main/RULES.md) and [seeds/httpsig.md](https://github.com/contribute-sh/ideas/blob/main/seeds/httpsig.md).
 
-Sealed checks decide whether each change is correct. Independent reviewers inspect prose-stripped diffs and submit unseen fresh cases. The automated Clerk app publishes `clerk/ready` and merges qualifying pull requests.
+Sealed checks decide whether each change is correct. Independent reviewers inspect prose-stripped diffs and submit unseen fresh cases. The automated Arbiter app publishes `arbiter/ready` and merges qualifying pull requests.
 
 ## Build
 
@@ -73,7 +73,7 @@ GOPROXY=off go test -v -count=1 ./vectors/...
 | `changelog.d/` | Per-PR changelog fragments | Build issues |
 | `cmd/httpsig/`, `pkg/` | Go 1.24 zero-dependency CLI and library source | Build issues |
 | `check-runner.lock` | Pinned immutable `check-runner@sha256:...` container digest | Upkeep |
-| `.github/workflows/` | Production workflows (`scope.yml`, `pr-checks.yml`, `clerk.yml`, `main-baseline.yml`) | Upkeep |
+| `.github/workflows/` | Production workflows (`scope.yml`, `pr-checks.yml`, `arbiter.yml`, `main-baseline.yml`) | Upkeep |
 | `harness/`, `tools/`, `rehearsals/`, `Makefile` | Runners, bootstrap script, validation, and build targets | Upkeep |
 
 Upkeep changes require two independent confirmations and are listed in [tools/paths.json](tools/paths.json).
