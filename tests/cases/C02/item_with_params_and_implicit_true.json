@@ -1,0 +1,6 @@
+{
+  "args": ["inspect", "--sfv-item", "\"@method\";req;sf=?1;key=\"a\";created=1618884473"],
+  "stdin": "",
+  "stdout": "\"@method\";req;sf;key=\"a\";created=1618884473\n",
+  "exit": 0
+}

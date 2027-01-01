@@ -1,0 +1,18 @@
+{
+  "clause": "C02",
+  "required": true,
+  "cases": [
+    "C02/int_positive",
+    "C02/int_max_15_digits",
+    "C02/int_overflow_16_digits",
+    "C02/decimal_trailing_zero_canonical",
+    "C02/string_escaped_quote_and_backslash",
+    "C02/token_basic",
+    "C02/byteseq_empty",
+    "C02/bool_true",
+    "C02/bool_invalid_digit",
+    "C02/item_with_params_and_implicit_true",
+    "C02/item_param_duplicate_last_wins",
+    "C02/item_param_uppercase_key_rejected"
+  ]
+}

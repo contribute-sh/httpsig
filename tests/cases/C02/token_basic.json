@@ -1,0 +1,6 @@
+{
+  "args": ["inspect", "--sfv-item", "foo123/bar_baz:qux"],
+  "stdin": "",
+  "stdout": "foo123/bar_baz:qux\n",
+  "exit": 0
+}
