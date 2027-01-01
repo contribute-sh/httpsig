@@ -11,10 +11,10 @@
       129975483
     ],
     "redraw_hours": 6,
-    "last_reconciled_at": "2027-01-01T15:31:02Z",
-    "last_processed_comment_id": 8284393823,
-    "ndjson_sha256": "sha256:204da0ef588406e2a38642a0ad4e3dec1792a0cd1c46956095612227b80c2160",
-    "duplicate_events_ignored": 0
+    "last_reconciled_at": "2027-01-01T15:31:30Z",
+    "last_processed_comment_id": 9206181307958,
+    "ndjson_sha256": "sha256:db3364a826d187696c92151c2b0525578bd30c4ee17860d2750cf620300ccbac",
+    "duplicate_events_ignored": 1
   },
   "system": {
     "stopped": false,
@@ -30,7 +30,7 @@
         "silent_login": "grok-a",
         "model_family": "xai",
         "assigned_at": "2026-12-31T03:53:20Z",
-        "elapsed_hours": 35.63
+        "elapsed_hours": 35.64
       },
       {
         "pr_number": 9,
@@ -38,7 +38,7 @@
         "silent_login": "codex-a",
         "model_family": "openai",
         "assigned_at": "2026-12-31T03:53:20Z",
-        "elapsed_hours": 35.63
+        "elapsed_hours": 35.64
       },
       {
         "pr_number": 9,
@@ -46,7 +46,7 @@
         "silent_login": "claude-a",
         "model_family": "anthropic",
         "assigned_at": "2026-12-31T03:53:20Z",
-        "elapsed_hours": 35.63
+        "elapsed_hours": 35.64
       }
     ],
     "release_blockers": []
@@ -624,7 +624,7 @@
           "model_family": "xai",
           "assigned_at": "2026-12-31T03:53:20Z",
           "redrawn": true,
-          "redrawn_at": "2027-01-01T15:31:02Z"
+          "redrawn_at": "2027-01-01T15:31:30Z"
         },
         {
           "owner_id": 102,
@@ -632,7 +632,7 @@
           "model_family": "openai",
           "assigned_at": "2026-12-31T03:53:20Z",
           "redrawn": true,
-          "redrawn_at": "2027-01-01T15:31:02Z"
+          "redrawn_at": "2027-01-01T15:31:30Z"
         },
         {
           "owner_id": 101,
@@ -640,7 +640,7 @@
           "model_family": "anthropic",
           "assigned_at": "2026-12-31T03:53:20Z",
           "redrawn": true,
-          "redrawn_at": "2027-01-01T15:31:02Z"
+          "redrawn_at": "2027-01-01T15:31:30Z"
         }
       ],
       "redraw_count": 3,
@@ -834,6 +834,14 @@
       "status": "refused",
       "refusal_code": "ACTIVE_CLAIM_LIMIT",
       "detail": "owner 8000094600349 already holds active claim on issue #4"
+    },
+    {
+      "comment_id": 9206181307958,
+      "created_at": "2027-01-01T15:31:30Z",
+      "type": "pr_opened",
+      "status": "refused",
+      "refusal_code": "NOT_CLAIMANT",
+      "detail": "owner 8000094600349 does not hold active claim on issue #5"
     }
   ]
 }
