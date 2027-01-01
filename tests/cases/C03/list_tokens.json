@@ -1,0 +1,6 @@
+{
+  "args": ["inspect", "--sfv-list", "sugar,   tea,   rum"],
+  "stdin": "",
+  "stdout": "sugar, tea, rum\n",
+  "exit": 0
+}

@@ -1,0 +1,6 @@
+{
+  "args": ["inspect", "--sfv-dict", "a=?0, b, c;foo=bar"],
+  "stdin": "",
+  "stdout": "a=?0, b, c;foo=bar\n",
+  "exit": 0
+}

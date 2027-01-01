@@ -1,0 +1,6 @@
+{
+  "args": ["inspect", "--sfv-dict", "sig1=(\"@method\" \"@authority\" \"@path\" \"content-digest\");created=1618884473;keyid=\"test-key-ed25519\""],
+  "stdin": "",
+  "stdout": "sig1=(\"@method\" \"@authority\" \"@path\" \"content-digest\");created=1618884473;keyid=\"test-key-ed25519\"\n",
+  "exit": 0
+}

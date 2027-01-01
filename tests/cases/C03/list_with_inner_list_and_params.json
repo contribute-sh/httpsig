@@ -1,0 +1,6 @@
+{
+  "args": ["inspect", "--sfv-list", "(\"foo\" \"bar\");lvl=1, (\"baz\" \"bat\");lvl=2;strict"],
+  "stdin": "",
+  "stdout": "(\"foo\" \"bar\");lvl=1, (\"baz\" \"bat\");lvl=2;strict\n",
+  "exit": 0
+}

@@ -1,0 +1,6 @@
+{
+  "args": ["inspect", "--sfv-list", ""],
+  "stdin": "",
+  "stdout": "\n",
+  "exit": 0
+}
