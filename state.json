@@ -14,7 +14,7 @@
     "last_reconciled_at": "2027-01-01T23:47:01Z",
     "last_processed_comment_id": 9465693001047,
     "ndjson_sha256": "sha256:88a3a536d8171e163b88bd4bf1f2fc4e6f199b98872cc332e4f675c3ba84cb61",
-    "duplicate_events_ignored": 0
+    "duplicate_events_ignored": 1
   },
   "system": {
     "stopped": false,
