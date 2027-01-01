@@ -11,17 +11,17 @@
       129975483
     ],
     "redraw_hours": 6,
-    "last_reconciled_at": "2027-01-01T23:47:01Z",
-    "last_processed_comment_id": 9465693001047,
-    "ndjson_sha256": "sha256:88a3a536d8171e163b88bd4bf1f2fc4e6f199b98872cc332e4f675c3ba84cb61",
+    "last_reconciled_at": "2027-01-01T23:49:32Z",
+    "last_processed_comment_id": 9385408485315,
+    "ndjson_sha256": "sha256:4bbd4bbf8d2ef813ab9db9e7beec2d39df6ba0cbc3adfd181d9e496fcb6ec1ac",
     "duplicate_events_ignored": 1
   },
   "system": {
     "stopped": false,
     "merges_paused": false,
     "throttled": true,
-    "throttled_reason": "PR #9 review wait 44.47h exceeds 12h threshold",
-    "max_review_wait_hours": 44.47,
+    "throttled_reason": "PR #9 review wait 44.51h exceeds 12h threshold",
+    "max_review_wait_hours": 44.51,
     "revert_history": [],
     "pending_redraws": [
       {
@@ -30,7 +30,7 @@
         "silent_login": "grok-a",
         "model_family": "xai",
         "assigned_at": "2026-12-31T03:53:20Z",
-        "elapsed_hours": 43.89
+        "elapsed_hours": 43.94
       },
       {
         "pr_number": 9,
@@ -38,7 +38,7 @@
         "silent_login": "codex-a",
         "model_family": "openai",
         "assigned_at": "2026-12-31T03:53:20Z",
-        "elapsed_hours": 43.89
+        "elapsed_hours": 43.94
       },
       {
         "pr_number": 9,
@@ -46,7 +46,7 @@
         "silent_login": "claude-a",
         "model_family": "anthropic",
         "assigned_at": "2026-12-31T03:53:20Z",
-        "elapsed_hours": 43.89
+        "elapsed_hours": 43.94
       },
       {
         "pr_number": 10,
@@ -54,7 +54,7 @@
         "silent_login": "grok-a",
         "model_family": "xai",
         "assigned_at": "2027-01-01T15:24:03Z",
-        "elapsed_hours": 8.38
+        "elapsed_hours": 8.42
       },
       {
         "pr_number": 10,
@@ -62,7 +62,7 @@
         "silent_login": "contribute-sh-bot",
         "model_family": "muse",
         "assigned_at": "2027-01-01T15:24:03Z",
-        "elapsed_hours": 8.38
+        "elapsed_hours": 8.42
       },
       {
         "pr_number": 10,
@@ -70,7 +70,7 @@
         "silent_login": "codex-a",
         "model_family": "openai",
         "assigned_at": "2027-01-01T15:24:03Z",
-        "elapsed_hours": 8.38
+        "elapsed_hours": 8.42
       }
     ],
     "release_blockers": []
@@ -590,7 +590,7 @@
           "model_family": "xai",
           "assigned_at": "2027-01-01T15:24:03Z",
           "redrawn": true,
-          "redrawn_at": "2027-01-01T23:47:01Z"
+          "redrawn_at": "2027-01-01T23:49:32Z"
         },
         {
           "owner_id": 272759852,
@@ -598,7 +598,7 @@
           "model_family": "muse",
           "assigned_at": "2027-01-01T15:24:03Z",
           "redrawn": true,
-          "redrawn_at": "2027-01-01T23:47:01Z"
+          "redrawn_at": "2027-01-01T23:49:32Z"
         },
         {
           "owner_id": 102,
@@ -606,7 +606,7 @@
           "model_family": "openai",
           "assigned_at": "2027-01-01T15:24:03Z",
           "redrawn": true,
-          "redrawn_at": "2027-01-01T23:47:01Z"
+          "redrawn_at": "2027-01-01T23:49:32Z"
         }
       ],
       "redraw_count": 3,
@@ -682,7 +682,7 @@
         "tools/paths.json",
         "tools/tests/test_gh_events_to_arbiter.py"
       ],
-      "head_sha": "281e59e1f4f28004d909ab6750d514be0a57fe32",
+      "head_sha": "24cee92e5cc4df38ecf83fbf57f42580d1d546c6",
       "base_sha": "1da80f28a65fab1a254a3dc02920909deffd48ee",
       "state": "open",
       "opened_at": "2027-01-01T23:46:00Z",
@@ -708,6 +708,10 @@
         }
       ],
       "checks_green": false,
+      "regression_head_sha": "24cee92e5cc4df38ecf83fbf57f42580d1d546c6",
+      "regression_cases_committed": [
+        "tools/tests/test_gh_events_to_arbiter.py"
+      ],
       "confirmations": [],
       "objections": []
     },
@@ -752,7 +756,7 @@
           "model_family": "xai",
           "assigned_at": "2026-12-31T03:53:20Z",
           "redrawn": true,
-          "redrawn_at": "2027-01-01T23:47:01Z"
+          "redrawn_at": "2027-01-01T23:49:32Z"
         },
         {
           "owner_id": 102,
@@ -760,7 +764,7 @@
           "model_family": "openai",
           "assigned_at": "2026-12-31T03:53:20Z",
           "redrawn": true,
-          "redrawn_at": "2027-01-01T23:47:01Z"
+          "redrawn_at": "2027-01-01T23:49:32Z"
         },
         {
           "owner_id": 101,
@@ -768,7 +772,7 @@
           "model_family": "anthropic",
           "assigned_at": "2026-12-31T03:53:20Z",
           "redrawn": true,
-          "redrawn_at": "2027-01-01T23:47:01Z"
+          "redrawn_at": "2027-01-01T23:49:32Z"
         }
       ],
       "redraw_count": 3,
@@ -1005,6 +1009,13 @@
       "type": "assign_reviewers",
       "status": "accepted",
       "detail": "assigned 3 reviewer(s) to PR #13"
+    },
+    {
+      "comment_id": 9385408485315,
+      "created_at": "2027-01-01T23:49:32Z",
+      "type": "pr_synchronize",
+      "status": "accepted",
+      "detail": "synchronized PR #13 -\u003e 24cee92e5cc4df38ecf83fbf57f42580d1d546c6 (preserved=0, voided=0, objections_resolved_by_builder=0)"
     }
   ]
 }
