@@ -11,17 +11,17 @@
       129975483
     ],
     "redraw_hours": 6,
-    "last_reconciled_at": "2027-01-01T15:24:03Z",
-    "last_processed_comment_id": 9485140479644,
-    "ndjson_sha256": "sha256:a757708cbd9f51734796c4572327318460d9fa53b118496a886e7d81b834171b",
+    "last_reconciled_at": "2027-01-01T15:31:02Z",
+    "last_processed_comment_id": 8284393823,
+    "ndjson_sha256": "sha256:204da0ef588406e2a38642a0ad4e3dec1792a0cd1c46956095612227b80c2160",
     "duplicate_events_ignored": 0
   },
   "system": {
     "stopped": false,
     "merges_paused": false,
     "throttled": true,
-    "throttled_reason": "PR #9 review wait 36.09h exceeds 12h threshold",
-    "max_review_wait_hours": 36.09,
+    "throttled_reason": "PR #9 review wait 36.21h exceeds 12h threshold",
+    "max_review_wait_hours": 36.21,
     "revert_history": [],
     "pending_redraws": [
       {
@@ -30,7 +30,7 @@
         "silent_login": "grok-a",
         "model_family": "xai",
         "assigned_at": "2026-12-31T03:53:20Z",
-        "elapsed_hours": 35.51
+        "elapsed_hours": 35.63
       },
       {
         "pr_number": 9,
@@ -38,7 +38,7 @@
         "silent_login": "codex-a",
         "model_family": "openai",
         "assigned_at": "2026-12-31T03:53:20Z",
-        "elapsed_hours": 35.51
+        "elapsed_hours": 35.63
       },
       {
         "pr_number": 9,
@@ -46,7 +46,7 @@
         "silent_login": "claude-a",
         "model_family": "anthropic",
         "assigned_at": "2026-12-31T03:53:20Z",
-        "elapsed_hours": 35.51
+        "elapsed_hours": 35.63
       }
     ],
     "release_blockers": []
@@ -624,7 +624,7 @@
           "model_family": "xai",
           "assigned_at": "2026-12-31T03:53:20Z",
           "redrawn": true,
-          "redrawn_at": "2027-01-01T15:24:03Z"
+          "redrawn_at": "2027-01-01T15:31:02Z"
         },
         {
           "owner_id": 102,
@@ -632,7 +632,7 @@
           "model_family": "openai",
           "assigned_at": "2026-12-31T03:53:20Z",
           "redrawn": true,
-          "redrawn_at": "2027-01-01T15:24:03Z"
+          "redrawn_at": "2027-01-01T15:31:02Z"
         },
         {
           "owner_id": 101,
@@ -640,7 +640,7 @@
           "model_family": "anthropic",
           "assigned_at": "2026-12-31T03:53:20Z",
           "redrawn": true,
-          "redrawn_at": "2027-01-01T15:24:03Z"
+          "redrawn_at": "2027-01-01T15:31:02Z"
         }
       ],
       "redraw_count": 3,
@@ -826,6 +826,14 @@
       "type": "assign_reviewers",
       "status": "accepted",
       "detail": "assigned 3 reviewer(s) to PR #10"
+    },
+    {
+      "comment_id": 8284393823,
+      "created_at": "2027-01-01T15:31:02Z",
+      "type": "claim",
+      "status": "refused",
+      "refusal_code": "ACTIVE_CLAIM_LIMIT",
+      "detail": "owner 8000094600349 already holds active claim on issue #4"
     }
   ]
 }
