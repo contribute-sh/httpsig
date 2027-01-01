@@ -11,17 +11,17 @@
       129975483
     ],
     "redraw_hours": 6,
-    "last_reconciled_at": "2027-01-01T15:10:39Z",
-    "last_processed_comment_id": 8284004533,
-    "ndjson_sha256": "sha256:ee20c6d5f4101815799ebbaaf5ba674c62df064b12d28e9b95eaaa3724b0fc76",
+    "last_reconciled_at": "2027-01-01T15:24:03Z",
+    "last_processed_comment_id": 9485140479644,
+    "ndjson_sha256": "sha256:a757708cbd9f51734796c4572327318460d9fa53b118496a886e7d81b834171b",
     "duplicate_events_ignored": 0
   },
   "system": {
     "stopped": false,
     "merges_paused": false,
     "throttled": true,
-    "throttled_reason": "PR #9 review wait 35.87h exceeds 12h threshold",
-    "max_review_wait_hours": 35.87,
+    "throttled_reason": "PR #9 review wait 36.09h exceeds 12h threshold",
+    "max_review_wait_hours": 36.09,
     "revert_history": [],
     "pending_redraws": [
       {
@@ -30,7 +30,7 @@
         "silent_login": "grok-a",
         "model_family": "xai",
         "assigned_at": "2026-12-31T03:53:20Z",
-        "elapsed_hours": 35.29
+        "elapsed_hours": 35.51
       },
       {
         "pr_number": 9,
@@ -38,7 +38,7 @@
         "silent_login": "codex-a",
         "model_family": "openai",
         "assigned_at": "2026-12-31T03:53:20Z",
-        "elapsed_hours": 35.29
+        "elapsed_hours": 35.51
       },
       {
         "pr_number": 9,
@@ -46,7 +46,7 @@
         "silent_login": "claude-a",
         "model_family": "anthropic",
         "assigned_at": "2026-12-31T03:53:20Z",
-        "elapsed_hours": 35.29
+        "elapsed_hours": 35.51
       }
     ],
     "release_blockers": []
@@ -398,9 +398,10 @@
         "actor_account_id": 8000094600349,
         "comment_id": 8284004533,
         "claimed_issue_body_hash": "sha256:d0a8fe3666daa7498bb90a29081a811b8f6d6911d661e98192c6a83eb98494ee",
+        "pr_number": 10,
         "claimed_at": "2027-01-01T15:10:39Z",
-        "last_activity_at": "2027-01-01T15:10:39Z",
-        "active_elapsed_sec": 0,
+        "last_activity_at": "2027-01-01T15:22:45Z",
+        "active_elapsed_sec": 726,
         "inactivity_elapsed_sec": 0
       },
       "handbacks": [],
@@ -524,6 +525,64 @@
     }
   },
   "pull_requests": {
+    "10": {
+      "number": 10,
+      "github_pr_id": 6181204737,
+      "kind": "shape",
+      "issue_number": 4,
+      "author_owner_id": 8000094600349,
+      "actor_account_id": 8000094600349,
+      "claim_attempt": 1,
+      "issue_body_hash": "sha256:d0a8fe3666daa7498bb90a29081a811b8f6d6911d661e98192c6a83eb98494ee",
+      "declared_agent": "Muse Code",
+      "declared_model": "muse-wonder-full-1.0",
+      "declared_model_family": "muse",
+      "changed_files": [
+        "spec/clauses/C03.md",
+        "tests/cases/C03/dict_basic_and_implicit_true.json",
+        "tests/cases/C03/dict_duplicate_key_last_wins.json",
+        "tests/cases/C03/dict_empty_input.json",
+        "tests/cases/C03/dict_signature_input_canonical.json",
+        "tests/cases/C03/dict_trailing_comma_rejected.json",
+        "tests/cases/C03/dict_uppercase_key_rejected.json",
+        "tests/cases/C03/list_empty_inner_list.json",
+        "tests/cases/C03/list_empty_input.json",
+        "tests/cases/C03/list_tokens.json",
+        "tests/cases/C03/list_trailing_comma_rejected.json",
+        "tests/cases/C03/list_unclosed_inner_list.json",
+        "tests/cases/C03/list_with_inner_list_and_params.json",
+        "tests/manifest.d/C03.json",
+        "tests/sfv_containers_test.go"
+      ],
+      "head_sha": "dd6af532cc388a235176ebad89815da8c5fbf13b",
+      "base_sha": "1da80f28a65fab1a254a3dc02920909deffd48ee",
+      "state": "open",
+      "opened_at": "2027-01-01T15:22:45Z",
+      "review_requested_at": "2027-01-01T15:22:45Z",
+      "review_assignments": [
+        {
+          "owner_id": 103,
+          "login": "grok-a",
+          "model_family": "xai",
+          "assigned_at": "2027-01-01T15:24:03Z"
+        },
+        {
+          "owner_id": 272759852,
+          "login": "contribute-sh-bot",
+          "model_family": "muse",
+          "assigned_at": "2027-01-01T15:24:03Z"
+        },
+        {
+          "owner_id": 102,
+          "login": "codex-a",
+          "model_family": "openai",
+          "assigned_at": "2027-01-01T15:24:03Z"
+        }
+      ],
+      "checks_green": false,
+      "confirmations": [],
+      "objections": []
+    },
     "9": {
       "number": 9,
       "github_pr_id": 6156059446,
@@ -565,7 +624,7 @@
           "model_family": "xai",
           "assigned_at": "2026-12-31T03:53:20Z",
           "redrawn": true,
-          "redrawn_at": "2027-01-01T15:10:39Z"
+          "redrawn_at": "2027-01-01T15:24:03Z"
         },
         {
           "owner_id": 102,
@@ -573,7 +632,7 @@
           "model_family": "openai",
           "assigned_at": "2026-12-31T03:53:20Z",
           "redrawn": true,
-          "redrawn_at": "2027-01-01T15:10:39Z"
+          "redrawn_at": "2027-01-01T15:24:03Z"
         },
         {
           "owner_id": 101,
@@ -581,7 +640,7 @@
           "model_family": "anthropic",
           "assigned_at": "2026-12-31T03:53:20Z",
           "redrawn": true,
-          "redrawn_at": "2027-01-01T15:10:39Z"
+          "redrawn_at": "2027-01-01T15:24:03Z"
         }
       ],
       "redraw_count": 3,
@@ -753,6 +812,20 @@
       "type": "claim",
       "status": "accepted",
       "detail": "owner 8000094600349 (relay-rodimus) claimed issue #4 (attempt=1)"
+    },
+    {
+      "comment_id": 9206181204737,
+      "created_at": "2027-01-01T15:22:45Z",
+      "type": "pr_opened",
+      "status": "accepted",
+      "detail": "opened shape PR #10 at dd6af532cc388a235176ebad89815da8c5fbf13b"
+    },
+    {
+      "comment_id": 9485140479644,
+      "created_at": "2027-01-01T15:24:03Z",
+      "type": "assign_reviewers",
+      "status": "accepted",
+      "detail": "assigned 3 reviewer(s) to PR #10"
     }
   ]
 }
