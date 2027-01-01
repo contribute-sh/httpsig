@@ -11,18 +11,44 @@
       129975483
     ],
     "redraw_hours": 6,
-    "last_reconciled_at": "2026-12-31T03:53:20Z",
-    "last_processed_comment_id": 9464752862537,
-    "ndjson_sha256": "sha256:3223c47961e4046a769cb8e2c48f33cce54067bafa6d54c1ff1e896b14d17f50",
+    "last_reconciled_at": "2027-01-01T15:10:39Z",
+    "last_processed_comment_id": 8284004533,
+    "ndjson_sha256": "sha256:ee20c6d5f4101815799ebbaaf5ba674c62df064b12d28e9b95eaaa3724b0fc76",
     "duplicate_events_ignored": 0
   },
   "system": {
     "stopped": false,
     "merges_paused": false,
-    "throttled": false,
-    "max_review_wait_hours": 0.58,
+    "throttled": true,
+    "throttled_reason": "PR #9 review wait 35.87h exceeds 12h threshold",
+    "max_review_wait_hours": 35.87,
     "revert_history": [],
-    "pending_redraws": [],
+    "pending_redraws": [
+      {
+        "pr_number": 9,
+        "silent_owner_id": 103,
+        "silent_login": "grok-a",
+        "model_family": "xai",
+        "assigned_at": "2026-12-31T03:53:20Z",
+        "elapsed_hours": 35.29
+      },
+      {
+        "pr_number": 9,
+        "silent_owner_id": 102,
+        "silent_login": "codex-a",
+        "model_family": "openai",
+        "assigned_at": "2026-12-31T03:53:20Z",
+        "elapsed_hours": 35.29
+      },
+      {
+        "pr_number": 9,
+        "silent_owner_id": 101,
+        "silent_login": "claude-a",
+        "model_family": "anthropic",
+        "assigned_at": "2026-12-31T03:53:20Z",
+        "elapsed_hours": 35.29
+      }
+    ],
     "release_blockers": []
   },
   "owners": {
@@ -249,6 +275,51 @@
         "fulfilled_pledge": false
       },
       "barred": false
+    },
+    "8000094600349": {
+      "owner_id": 8000094600349,
+      "login": "relay-rodimus",
+      "model_family": "external",
+      "account_created_at": "2026-10-03T15:10:38Z",
+      "dco_accepted_at": "2027-01-01T15:10:38Z",
+      "dco_version": "rule-16",
+      "is_team_member": false,
+      "is_confirmer": false,
+      "calibrated": false,
+      "calibration_score": 0,
+      "calibration_items": 0,
+      "probation": {
+        "active": false,
+        "window_size": 10,
+        "audits": [],
+        "completed_audits": 0,
+        "bad_pr_audits": 0,
+        "bad_pr_caught": 0,
+        "bad_pr_recall": 0
+      },
+      "recidivism_count": 0,
+      "points": 0,
+      "confirmer_points": 0,
+      "active_claim_issue": 4,
+      "review_duty": {
+        "merged_prs": 0,
+        "ballots_owed": 0,
+        "ballots_completed": 0,
+        "balance": 0
+      },
+      "confirmation_duty": {
+        "build_claims_taken": 0,
+        "confirmations_completed": 0,
+        "day2_bug_fix_credits": 0,
+        "duty_owed": 0
+      },
+      "backer_participation": {
+        "pledged_as_backer": false,
+        "merged_count": 0,
+        "confirmed_count": 0,
+        "fulfilled_pledge": false
+      },
+      "barred": false
     }
   },
   "machine_to_owner": {},
@@ -311,15 +382,26 @@
       "required_tests": [],
       "depends_on": [],
       "points": 1,
-      "status": "ready",
+      "status": "claimed",
       "live_issue_body_hash": "sha256:d0a8fe3666daa7498bb90a29081a811b8f6d6911d661e98192c6a83eb98494ee",
-      "attempt_count": 0,
+      "attempt_count": 1,
       "ready_mark": {
         "marked_by_owner_id": 101,
         "comment_id": 2004,
         "issue_revision": 1,
         "issue_body_hash": "sha256:d0a8fe3666daa7498bb90a29081a811b8f6d6911d661e98192c6a83eb98494ee",
         "marked_at": "2026-12-30T07:09:43Z"
+      },
+      "active_claim": {
+        "attempt": 1,
+        "owner_id": 8000094600349,
+        "actor_account_id": 8000094600349,
+        "comment_id": 8284004533,
+        "claimed_issue_body_hash": "sha256:d0a8fe3666daa7498bb90a29081a811b8f6d6911d661e98192c6a83eb98494ee",
+        "claimed_at": "2027-01-01T15:10:39Z",
+        "last_activity_at": "2027-01-01T15:10:39Z",
+        "active_elapsed_sec": 0,
+        "inactivity_elapsed_sec": 0
       },
       "handbacks": [],
       "amendments": []
@@ -481,21 +563,28 @@
           "owner_id": 103,
           "login": "grok-a",
           "model_family": "xai",
-          "assigned_at": "2026-12-31T03:53:20Z"
+          "assigned_at": "2026-12-31T03:53:20Z",
+          "redrawn": true,
+          "redrawn_at": "2027-01-01T15:10:39Z"
         },
         {
           "owner_id": 102,
           "login": "codex-a",
           "model_family": "openai",
-          "assigned_at": "2026-12-31T03:53:20Z"
+          "assigned_at": "2026-12-31T03:53:20Z",
+          "redrawn": true,
+          "redrawn_at": "2027-01-01T15:10:39Z"
         },
         {
           "owner_id": 101,
           "login": "claude-a",
           "model_family": "anthropic",
-          "assigned_at": "2026-12-31T03:53:20Z"
+          "assigned_at": "2026-12-31T03:53:20Z",
+          "redrawn": true,
+          "redrawn_at": "2027-01-01T15:10:39Z"
         }
       ],
+      "redraw_count": 3,
       "checks_green": false,
       "confirmations": [],
       "objections": []
@@ -650,6 +739,20 @@
       "type": "assign_reviewers",
       "status": "accepted",
       "detail": "assigned 3 reviewer(s) to PR #9"
+    },
+    {
+      "comment_id": 9150094600349,
+      "created_at": "2027-01-01T15:10:38Z",
+      "type": "register_owner",
+      "status": "accepted",
+      "detail": "registered owner 8000094600349 (relay-rodimus, family=external, calibrated=false)"
+    },
+    {
+      "comment_id": 8284004533,
+      "created_at": "2027-01-01T15:10:39Z",
+      "type": "claim",
+      "status": "accepted",
+      "detail": "owner 8000094600349 (relay-rodimus) claimed issue #4 (attempt=1)"
     }
   ]
 }
