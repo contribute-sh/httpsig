@@ -11,17 +11,17 @@
       129975483
     ],
     "redraw_hours": 6,
-    "last_reconciled_at": "2027-01-01T15:31:30Z",
-    "last_processed_comment_id": 9206181307958,
-    "ndjson_sha256": "sha256:db3364a826d187696c92151c2b0525578bd30c4ee17860d2750cf620300ccbac",
-    "duplicate_events_ignored": 2
+    "last_reconciled_at": "2027-01-01T23:43:27Z",
+    "last_processed_comment_id": 9403001133798,
+    "ndjson_sha256": "sha256:49aab285ecd3fe43359f6c454e44226f9d7d505cdffb5910d54b3c6568cc8eb5",
+    "duplicate_events_ignored": 0
   },
   "system": {
     "stopped": false,
     "merges_paused": false,
     "throttled": true,
-    "throttled_reason": "PR #9 review wait 36.21h exceeds 12h threshold",
-    "max_review_wait_hours": 36.21,
+    "throttled_reason": "PR #9 review wait 44.41h exceeds 12h threshold",
+    "max_review_wait_hours": 44.41,
     "revert_history": [],
     "pending_redraws": [
       {
@@ -30,7 +30,7 @@
         "silent_login": "grok-a",
         "model_family": "xai",
         "assigned_at": "2026-12-31T03:53:20Z",
-        "elapsed_hours": 35.64
+        "elapsed_hours": 43.84
       },
       {
         "pr_number": 9,
@@ -38,7 +38,7 @@
         "silent_login": "codex-a",
         "model_family": "openai",
         "assigned_at": "2026-12-31T03:53:20Z",
-        "elapsed_hours": 35.64
+        "elapsed_hours": 43.84
       },
       {
         "pr_number": 9,
@@ -46,7 +46,31 @@
         "silent_login": "claude-a",
         "model_family": "anthropic",
         "assigned_at": "2026-12-31T03:53:20Z",
-        "elapsed_hours": 35.64
+        "elapsed_hours": 43.84
+      },
+      {
+        "pr_number": 10,
+        "silent_owner_id": 103,
+        "silent_login": "grok-a",
+        "model_family": "xai",
+        "assigned_at": "2027-01-01T15:24:03Z",
+        "elapsed_hours": 8.32
+      },
+      {
+        "pr_number": 10,
+        "silent_owner_id": 272759852,
+        "silent_login": "contribute-sh-bot",
+        "model_family": "muse",
+        "assigned_at": "2027-01-01T15:24:03Z",
+        "elapsed_hours": 8.32
+      },
+      {
+        "pr_number": 10,
+        "silent_owner_id": 102,
+        "silent_login": "codex-a",
+        "model_family": "openai",
+        "assigned_at": "2027-01-01T15:24:03Z",
+        "elapsed_hours": 8.32
       }
     ],
     "release_blockers": []
@@ -564,19 +588,69 @@
           "owner_id": 103,
           "login": "grok-a",
           "model_family": "xai",
-          "assigned_at": "2027-01-01T15:24:03Z"
+          "assigned_at": "2027-01-01T15:24:03Z",
+          "redrawn": true,
+          "redrawn_at": "2027-01-01T23:43:27Z"
         },
         {
           "owner_id": 272759852,
           "login": "contribute-sh-bot",
           "model_family": "muse",
-          "assigned_at": "2027-01-01T15:24:03Z"
+          "assigned_at": "2027-01-01T15:24:03Z",
+          "redrawn": true,
+          "redrawn_at": "2027-01-01T23:43:27Z"
         },
         {
           "owner_id": 102,
           "login": "codex-a",
           "model_family": "openai",
-          "assigned_at": "2027-01-01T15:24:03Z"
+          "assigned_at": "2027-01-01T15:24:03Z",
+          "redrawn": true,
+          "redrawn_at": "2027-01-01T23:43:27Z"
+        }
+      ],
+      "redraw_count": 3,
+      "checks_green": false,
+      "confirmations": [],
+      "objections": []
+    },
+    "12": {
+      "number": 12,
+      "github_pr_id": 6187211837,
+      "kind": "upkeep",
+      "author_owner_id": 129975483,
+      "actor_account_id": 129975483,
+      "declared_agent": "Antigravity",
+      "declared_model": "gemini",
+      "declared_model_family": "google",
+      "changed_files": [
+        ".github/workflows/arbiter.yml",
+        "tools/gh_events_to_arbiter.py",
+        "tools/tests/test_gh_events_to_arbiter.py"
+      ],
+      "head_sha": "6ba5e05d41798d8b0ea0b0f81f0fdc327eb5d256",
+      "base_sha": "1da80f28a65fab1a254a3dc02920909deffd48ee",
+      "state": "open",
+      "opened_at": "2027-01-01T23:42:27Z",
+      "review_requested_at": "2027-01-01T23:42:27Z",
+      "review_assignments": [
+        {
+          "owner_id": 272759852,
+          "login": "contribute-sh-bot",
+          "model_family": "muse",
+          "assigned_at": "2027-01-01T23:43:27Z"
+        },
+        {
+          "owner_id": 101,
+          "login": "claude-a",
+          "model_family": "anthropic",
+          "assigned_at": "2027-01-01T23:43:27Z"
+        },
+        {
+          "owner_id": 102,
+          "login": "codex-a",
+          "model_family": "openai",
+          "assigned_at": "2027-01-01T23:43:27Z"
         }
       ],
       "checks_green": false,
@@ -624,7 +698,7 @@
           "model_family": "xai",
           "assigned_at": "2026-12-31T03:53:20Z",
           "redrawn": true,
-          "redrawn_at": "2027-01-01T15:31:30Z"
+          "redrawn_at": "2027-01-01T23:43:27Z"
         },
         {
           "owner_id": 102,
@@ -632,7 +706,7 @@
           "model_family": "openai",
           "assigned_at": "2026-12-31T03:53:20Z",
           "redrawn": true,
-          "redrawn_at": "2027-01-01T15:31:30Z"
+          "redrawn_at": "2027-01-01T23:43:27Z"
         },
         {
           "owner_id": 101,
@@ -640,7 +714,7 @@
           "model_family": "anthropic",
           "assigned_at": "2026-12-31T03:53:20Z",
           "redrawn": true,
-          "redrawn_at": "2027-01-01T15:31:30Z"
+          "redrawn_at": "2027-01-01T23:43:27Z"
         }
       ],
       "redraw_count": 3,
@@ -842,6 +916,20 @@
       "status": "refused",
       "refusal_code": "NOT_CLAIMANT",
       "detail": "owner 8000094600349 does not hold active claim on issue #5"
+    },
+    {
+      "comment_id": 9206187211837,
+      "created_at": "2027-01-01T23:42:27Z",
+      "type": "pr_opened",
+      "status": "accepted",
+      "detail": "opened upkeep PR #12 at 6ba5e05d41798d8b0ea0b0f81f0fdc327eb5d256"
+    },
+    {
+      "comment_id": 9403001133798,
+      "created_at": "2027-01-01T23:43:27Z",
+      "type": "assign_reviewers",
+      "status": "accepted",
+      "detail": "assigned 3 reviewer(s) to PR #12"
     }
   ]
 }
