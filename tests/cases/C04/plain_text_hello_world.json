@@ -1,0 +1,6 @@
+{
+  "args": ["digest", "--alg", "sha-256", "--alg", "sha-512"],
+  "stdin": "hello world",
+  "stdout": "sha-256=:uU0nuZNNPgilLlLX2n2r+sSE7+N6U4DukIj3rOLvzek=:, sha-512=:MJ7MSJwS1utMxA9QyQLytNDtd+5RGnx6m808qG1M2G+YndNbxf9JlnDaNCVbRbDP2DDoH2Bdz33FVC6TrpzXbw==:\n",
+  "exit": 0
+}

@@ -1,0 +1,24 @@
+{
+  "clause": "C04",
+  "required": true,
+  "cases": [
+    "C04/empty_body_sha256",
+    "C04/empty_body_sha512",
+    "C04/rfc9530_json_hello_world_sha256",
+    "C04/rfc9530_json_hello_world_sha512",
+    "C04/rfc9530_json_multi_algorithm",
+    "C04/plain_text_hello_world",
+    "C04/verify_json_sha256_ok",
+    "C04/negative_tampered_sha256_digest",
+    "C04/negative_non_bytesequence_value",
+    "C04/negative_unsupported_alg_only",
+    "C04/prefer_sha256_higher_weight",
+    "C04/prefer_sha512_higher_weight",
+    "C04/skip_unsupported_select_sha256",
+    "C04/tie_break_by_server_order",
+    "C04/all_zero_weights_rejected",
+    "C04/weight_above_10_rejected",
+    "C04/negative_weight_rejected",
+    "C04/type_confusion_string_weight_rejected"
+  ]
+}

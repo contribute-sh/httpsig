@@ -1,0 +1,7 @@
+{
+  "args": ["digest", "--verify", "sha-256=:Y48E9qOokqqrvdts8nOJRJN3OWDUoyWxBf7kbu9DBPE=:"],
+  "stdin": "{\"hello\": \"world\"}",
+  "stdout": "",
+  "stderr": "DIGEST_MISMATCH\n",
+  "exit": 1
+}

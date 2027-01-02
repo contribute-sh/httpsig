@@ -1,0 +1,6 @@
+{
+  "args": ["digest", "--verify", "md5=:1B2M2Y8AsgTpgAmY7PhCfg==:"],
+  "stdin": "{\"hello\": \"world\"}",
+  "stdout": "",
+  "exit": 1
+}

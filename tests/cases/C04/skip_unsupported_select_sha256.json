@@ -1,0 +1,6 @@
+{
+  "args": ["digest", "--want", "md5=10, sha-256=5"],
+  "stdin": "",
+  "stdout": "sha-256\n",
+  "exit": 0
+}
