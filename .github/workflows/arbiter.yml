@@ -375,7 +375,7 @@ jobs:
               # Draw 3 reviewers across >= 2 model families (G2) and replace silent >6h reviewers automatically
               draw_plan = bridge.compute_pr_redraw_plan(pr_rec, pending_redraws=(state.get("system") or {}).get("pending_redraws") or [], owners=state.get("owners"))
               round_num = int(draw_plan["round_num"])
-              seed_str = f"{repo}:{num}:{head_sha}" if not draw_plan["is_redraw"] else f"{repo}:{num}:{head_sha}:redraw:{round_num}"
+              seed_str = f"{repo}:{num}:{head_sha}" if round_num <= 0 else f"{repo}:{num}:{head_sha}:redraw:{round_num}"
               seed, draw_path = hashlib.sha256(seed_str.encode("utf-8")).hexdigest(), pathlib.Path(f"/tmp/draw-{num}.json")
               if draw_path.exists():
                   draw_path.unlink()
@@ -400,8 +400,8 @@ jobs:
                               round_num=round_num,
                           )
                       )
-                      marker = f"<!-- arbiter-redraw:pr={num}:sha={head_sha[:12]}:r={round_num} -->" if draw_plan["is_redraw"] else f"<!-- arbiter-draw:pr={num}:sha={head_sha[:12]} -->"
-                      legacy_marker = marker if draw_plan["is_redraw"] else f"<!-- clerk-draw:pr={num}:sha={head_sha[:12]} -->"
+                      marker = f"<!-- arbiter-redraw:pr={num}:sha={head_sha[:12]}:r={round_num} -->" if round_num > 0 else f"<!-- arbiter-draw:pr={num}:sha={head_sha[:12]} -->"
+                      legacy_marker = marker if round_num > 0 else f"<!-- clerk-draw:pr={num}:sha={head_sha[:12]} -->"
                       existing_comments = gh("GET", f"repos/{repo}/issues/{num}/comments?per_page=100")
                       if not any((marker in str(c.get("body") or "") or legacy_marker in str(c.get("body") or "")) for c in existing_comments):
                           rlist = ", ".join(f"`{r['login']}` ({r['model_family']})" for r in reviewers)
