@@ -864,6 +864,8 @@ class TestGhEventsToArbiter(unittest.TestCase):
         self.assertEqual(bridge.compute_next_work(unass, owner_id=201)["action"], "ready_issue")
         unass["pull_requests"]["11"]["review_assignments"] = []
         self.assertEqual(bridge.compute_next_work(unass, owner_id=201)["action"], "review_pr")
+        bf = json.loads(json.dumps(free)); bf["issues"]["2"] = {"number": 2, "title": "Bug", "kind": "bug_fix", "status": "ready", "author_owner_id": 202}
+        self.assertEqual((bridge.compute_next_work(bf, owner_id=201)["action"], bridge.compute_next_work(bf, owner_id=201)["target"]["issue_number"]), ("claim_issue", 5))
 
 
 if __name__ == "__main__":
