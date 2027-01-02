@@ -14,7 +14,7 @@
     "last_reconciled_at": "2027-01-02T16:50:22Z",
     "last_processed_comment_id": 9797137937296,
     "ndjson_sha256": "sha256:52dc8d9ef613e9c5a2c0aca981a7f94621b158c124bd58b497f1899f54e25c53",
-    "duplicate_events_ignored": 0
+    "duplicate_events_ignored": 1
   },
   "system": {
     "stopped": false,
